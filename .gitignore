@@ -1,0 +1,69 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Node
+node_modules/
+dist/
+
+# Database
+*.db
+*.sqlite3
+
+# ZIP files
+*.zip
+
+# Logs
+*.log
+
+# Python virtual environment
+backend/venv/
+venv/
+.venv/
+
+# Node dependencies
+frontend/node_modules/
+
+# Environment secrets
+backend/.env
+.env
+
+# Database and Python cache
+*.db
+__pycache__/
+*.pyc
+
+# ZIP files
+*.zip
+
+# Python virtual environments
+backend/venv/
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Node dependencies
+frontend/node_modules/
+
+# Environment secrets
+backend/.env
+.env
+
+# Database files
+*.db
+
+# Build files
+frontend/dist/
+
+# ZIP files
+*.zip

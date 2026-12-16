@@ -1,0 +1,42 @@
+* { box-sizing: border-box; }
+.interview-session-page { min-height: 100vh; background: #f7f6fc; color: #191827; padding-bottom: 60px; }
+.session-topbar { height: 72px; display: flex; align-items: center; justify-content: space-between; padding: 0 6%; background: #fff; border-bottom: 1px solid #eceaf3; }
+.session-back { border: 0; background: transparent; color: #6550bb; display: inline-flex; align-items: center; gap: 8px; font-weight: 650; cursor: pointer; }
+.session-role { font-weight: 750; }
+.session-duration { display: flex; align-items: center; gap: 7px; color: #716d7e; font-size: 14px; }
+.session-content { max-width: 900px; margin: 48px auto; padding: 0 22px; }
+.session-heading { text-align: center; margin-bottom: 30px; }
+.session-eyebrow { color: #7650d5; font-size: 12px; letter-spacing: 1.5px; font-weight: 800; }
+.session-heading h1 { font-size: clamp(27px, 4vw, 38px); margin: 10px 0; letter-spacing: -1.2px; }
+.session-heading p { color: #777384; margin: 0; line-height: 1.6; }
+.session-progress-card, .session-chat-card { background: #fff; border: 1px solid #eceaf2; border-radius: 18px; box-shadow: 0 8px 30px rgba(39, 28, 76, .04); }
+.session-progress-card { padding: 22px 25px; margin-bottom: 20px; }
+.session-progress-label { display: flex; justify-content: space-between; font-size: 14px; font-weight: 700; margin-bottom: 12px; }
+.session-progress-label span:last-child { color: #7650d5; }
+.session-progress-track { height: 8px; background: #eeeaf8; border-radius: 20px; overflow: hidden; }
+.session-progress-fill { height: 100%; background: linear-gradient(90deg, #7044dc, #9258e9); border-radius: 20px; transition: width .25s ease; }
+.session-tags { display: flex; gap: 8px; margin-top: 15px; }
+.session-tags span { background: #f4f1fc; color: #6850b7; border-radius: 20px; padding: 6px 11px; font-size: 12px; font-weight: 650; }
+.session-chat-card { padding: 28px; }
+.session-question { display: flex; align-items: flex-start; gap: 14px; }
+.session-avatar { width: 44px; height: 44px; flex: 0 0 44px; border-radius: 14px; display: grid; place-items: center; }
+.ai-avatar { color: #7044cf; background: #f0eaff; }
+.session-bubble { background: #f8f7fc; border: 1px solid #efedf5; padding: 17px 20px; border-radius: 4px 16px 16px 16px; flex: 1; }
+.session-speaker { color: #7650d5; font-size: 13px; font-weight: 750; margin-bottom: 8px; }
+.session-bubble p { margin: 0; font-size: 17px; line-height: 1.6; font-weight: 600; }
+.session-answer-area { margin: 28px 0 0 58px; }
+.session-answer-area label { display: block; font-weight: 700; font-size: 14px; margin-bottom: 10px; }
+.session-answer-area textarea { width: 100%; resize: vertical; min-height: 150px; padding: 15px; border: 1px solid #dedbe8; border-radius: 12px; font: inherit; outline: none; color: #252333; }
+.session-answer-area textarea:focus { border-color: #8054dc; box-shadow: 0 0 0 3px rgba(128,84,220,.10); }
+.session-answer-footer { display: flex; justify-content: space-between; align-items: center; margin-top: 13px; color: #8b8795; font-size: 12px; }
+.session-answer-footer button, .session-submitted button { border: 0; border-radius: 10px; padding: 12px 18px; color: #fff; background: linear-gradient(100deg, #7044dc, #8b51e4); font-weight: 700; display: inline-flex; align-items: center; gap: 9px; cursor: pointer; }
+.session-answer-footer button:disabled { opacity: .45; cursor: not-allowed; }
+.session-submitted { margin: 26px 0 0 58px; padding: 18px; background: #f5fbf7; border: 1px solid #dcefe2; border-radius: 12px; display: flex; align-items: center; gap: 13px; flex-wrap: wrap; }
+.submitted-icon { color: #26965a; }
+.session-submitted div:nth-child(2) { flex: 1; min-width: 180px; }
+.session-submitted h3 { margin: 0 0 5px; font-size: 15px; }
+.session-submitted p { margin: 0; color: #6d776f; font-size: 13px; line-height: 1.5; }
+.session-note { display: flex; gap: 10px; align-items: flex-start; color: #777384; font-size: 13px; line-height: 1.6; margin: 18px 5px; }
+.session-note svg { color: #7650d5; flex: 0 0 auto; margin-top: 1px; }
+@media (max-width: 650px) { .session-topbar { padding: 0 16px; } .session-role { display: none; } .session-content { margin: 28px auto; } .session-chat-card { padding: 18px; } .session-answer-area, .session-submitted { margin-left: 0; } .session-answer-footer { align-items: flex-end; gap: 12px; } }
+

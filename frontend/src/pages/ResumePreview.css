@@ -1,0 +1,300 @@
+
+/* Main page */
+.resume-preview-page {
+  min-height: 100vh;
+  background: #f4f3fa;
+  padding: 30px 20px;
+  font-family: Arial, sans-serif;
+}
+
+/* Top toolbar */
+.resume-toolbar {
+  max-width: 1100px;
+  margin: 0 auto 25px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  background: white;
+  padding: 18px 22px;
+  border-radius: 12px;
+  box-shadow: 0 3px 15px rgba(0, 0, 0, 0.05);
+}
+
+.resume-toolbar h2 {
+  color: #30245c;
+  font-size: 22px;
+  margin: 0;
+}
+
+/* Toolbar buttons */
+.resume-toolbar button,
+.resume-empty button {
+  background: #6845d8;
+  color: white;
+  border: none;
+  padding: 11px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  transition: 0.2s ease;
+}
+
+.resume-toolbar button:hover,
+.resume-empty button:hover {
+  background: #5031b5;
+}
+
+.resume-toolbar button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Download buttons container */
+.download-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.download-button {
+  background: #6845d8;
+}
+
+/* Resume paper */
+.resume-paper {
+  width: 100%;
+  max-width: 850px;
+  min-height: 1050px;
+  margin: 0 auto;
+  padding: 55px 65px;
+  background: white;
+  color: #222;
+  box-shadow: 0 5px 25px rgba(0, 0, 0, 0.08);
+  font-family: Arial, sans-serif;
+  line-height: 1.5;
+  box-sizing: border-box;
+}
+
+/* Resume header */
+.resume-header {
+  text-align: center;
+  border-bottom: 2px solid #333;
+  padding-bottom: 18px;
+  margin-bottom: 25px;
+}
+
+.resume-header h1 {
+  font-size: 28px;
+  color: #222;
+  margin: 0 0 12px;
+}
+
+.resume-contact {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 8px 15px;
+  font-size: 12px;
+  color: #444;
+  overflow-wrap: anywhere;
+}
+
+/* Resume sections */
+.resume-section {
+  margin-bottom: 24px;
+  break-inside: avoid;
+}
+
+.resume-section h2 {
+  font-size: 16px;
+  color: #30245c;
+  text-transform: uppercase;
+  border-bottom: 1px solid #777;
+  padding-bottom: 5px;
+  margin: 0 0 12px;
+  letter-spacing: 0.5px;
+}
+
+.resume-section-content {
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.resume-section-content p {
+  margin: 4px 0;
+  font-size: 13px;
+}
+
+/* Lists */
+.resume-list {
+  padding-left: 20px;
+  margin: 5px 0;
+}
+
+.resume-list li {
+  margin-bottom: 6px;
+  font-size: 13px;
+}
+
+.resume-item-detail {
+  margin-bottom: 4px;
+  overflow-wrap: anywhere;
+}
+
+.resume-item-detail strong {
+  text-transform: capitalize;
+}
+
+/* Empty resume */
+.resume-empty {
+  max-width: 600px;
+  margin: 100px auto;
+  padding: 45px;
+  background: white;
+  text-align: center;
+  border-radius: 12px;
+  box-shadow: 0 5px 25px rgba(0, 0, 0, 0.08);
+}
+
+.resume-empty h2 {
+  color: #30245c;
+}
+
+.resume-empty p {
+  color: #666;
+  margin-bottom: 20px;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .resume-preview-page {
+    padding: 15px 10px;
+  }
+
+  .resume-toolbar {
+    justify-content: center;
+    text-align: center;
+  }
+
+  .resume-toolbar h2 {
+    width: 100%;
+    order: -1;
+  }
+
+  .download-actions {
+    justify-content: center;
+  }
+
+  .resume-paper {
+    padding: 30px 22px;
+  }
+
+  .resume-header h1 {
+    font-size: 23px;
+  }
+}
+
+/* PDF / Print layout */
+@media print {
+  @page {
+    size: A4;
+    margin: 15mm;
+  }
+
+  body {
+    background: white !important;
+  }
+
+  .resume-preview-page {
+    padding: 0;
+    background: white;
+  }
+
+  .resume-toolbar {
+    display: none !important;
+  }
+
+  .resume-paper {
+    width: 100%;
+    max-width: none;
+    min-height: auto;
+    margin: 0;
+    padding: 0;
+    box-shadow: none;
+  }
+
+  .resume-section {
+    break-inside: avoid;
+  }
+}
+
+
+/* Resume item titles */
+
+.resume-item {
+  margin-bottom: 12px;
+  break-inside: avoid;
+}
+
+.resume-item-title {
+  font-size: 13px;
+  font-weight: 700;
+  color: #222;
+  margin: 5px 0;
+}
+
+/* Resume item details */
+
+.resume-item-detail {
+  font-size: 13px;
+  line-height: 1.6;
+  margin-left: 22px;
+  margin-bottom: 3px;
+}
+
+/* Bullet formatting */
+
+.resume-list {
+  padding-left: 25px;
+  margin: 4px 0 8px;
+}
+
+.resume-list li {
+  font-size: 13px;
+  line-height: 1.6;
+  margin-bottom: 3px;
+}
+
+/* Contact information */
+
+.resume-contact {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 5px 12px;
+  font-size: 11px;
+  color: #444;
+}
+
+.resume-contact span:not(:last-child)::after {
+  content: "|";
+  margin-left: 12px;
+  color: #777;
+}
+
+/* Section spacing */
+
+.resume-section {
+  margin-bottom: 22px;
+  break-inside: auto;
+}
+
+.resume-section h2 {
+  font-size: 19px;
+  color: #30245c;
+  margin-bottom: 10px;
+}
